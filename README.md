@@ -1,6 +1,6 @@
 # Merge Accountability
 
-Companion repository for **"Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory Systems"** (Izgorodin and Timoshina, 2026; arXiv submission pending).
+Companion repository for **"Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory Systems"** (Izgorodin and Timoshina, 2026; [arXiv:2612.15556](https://arxiv.org/abs/2612.15556)).
 
 The paper is a dated source review: no reviewed system was executed, and every claim about a named system is a reading of pinned commits, vendor documentation, and maintainer threads. The one execution in the paper lives in `experiments/degenerate-baseline/` and exercises the benchmark's reader-grader pair, not any memory system. This repository is where the readings and that experiment are checkable.
 
@@ -28,6 +28,20 @@ The applicability predicate, stated once and mechanically: the criteria apply to
 ## Corrections
 
 The paper's central claim is falsifiable, and this repository is the place to falsify it. If you maintain one of the reviewed systems and a reading is wrong — a code path we called dead is exercised, a rate is published somewhere we did not find — open an issue or a PR against `CORRECTIONS.md`. Corrections are recorded as dated entries and acknowledged in revisions of the paper.
+
+## Citation
+
+```bibtex
+@misc{izgorodin2026merge,
+  title         = {Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory Systems},
+  author        = {Izgorodin, Edward and Timoshina, Olga},
+  year          = {2026},
+  eprint        = {2612.15556},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DB},
+  url           = {https://arxiv.org/abs/2612.15556}
+}
+```
 
 ## License
 
